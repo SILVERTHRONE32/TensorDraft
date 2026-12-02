@@ -8,6 +8,10 @@ TensorDraft is a visual workbench for designing neural networks. The idea is to 
 
 [Open the browser editor](https://tensordraft.org/editor/) · [Quickstart guide](https://tensordraft.org/guide/)
 
+## Windows download
+
+[Get TensorDraft from the Microsoft Store](https://apps.microsoft.com/detail/9phd5lk19f0h?ocid=webpdpshare).
+
 ## Linux downloads
 
 [Download TensorDraft v0.4.2 for Linux x86-64](https://github.com/SILVERTHRONE32/TensorDraft/releases/tag/v0.4.2). Choose the DEB for Ubuntu, the RPM for Fedora, or the `.pkg.tar.zst` for a manual Arch Linux install. The release notes include installation and signature verification commands.
@@ -17,3 +21,7 @@ Compare the fingerprint of the downloaded public key with the original signing f
 ```text
 23E7 EAD7 258F EB80 1DA6 70CD B39C 3F63 0EA4 F590
 ```
+
+## macOS
+
+The desktop app currently supports Windows and Linux. On macOS, use the [browser-based editor](https://tensordraft.org/editor/).
